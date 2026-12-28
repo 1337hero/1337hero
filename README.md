@@ -1,7 +1,7 @@
 # Mike Key
 
-Fullstack Engineer & AI Consultant @ 1337Hero and creator of FasterChat & Leet Engine
-Building deterministically with a AI. Quants + benchmarks and local inference.
+Fullstack Engineer & AI Consultant @ 1337Hero and creator of FasterChat & Leet Engine.<br>
+Building deterministically with a AI. Experimenting with Fine-tuning, Quants, benchmarks and local inference serving.<br>
 Self-hosted everything. I write about the homelab, local AI, and agent architecture on X and at [mikekey.com](https://mikekey.com).
 
 ## Connect
